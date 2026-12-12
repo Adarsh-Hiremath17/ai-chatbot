@@ -1,1 +1,1 @@
-# ai-chatbot
+echo "Chatbot built with Python, Streamlit and Gemini API. Run: set GEMINI_API_KEY, then python -m streamlit run app.py" >> README.md
